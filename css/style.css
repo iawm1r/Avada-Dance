@@ -437,7 +437,7 @@ main {
         overflow-x: auto;
         cursor: grab;
         user-select: none;
-
+        overflow-y: hidden;
         &::-webkit-scrollbar {
           display: none;
         }
