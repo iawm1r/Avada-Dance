@@ -82,11 +82,12 @@ menuItems.forEach((items) => {
 });
 const sidebar = document.getElementById("sidebar");
 const openBtn = document.getElementById("openMenuBtn");
-openBtn.addEventListener("click", () => {
-  sidebar.classList.add("active");
+openBtn.addEventListener("click", (e) => {
+  e.stopPropagation()
+  sidebar.classList.toggle("active");
 });
 document.addEventListener("click", (e) => {
-  if (!sidebar.contains(e.target) && !openBtn.contains(e.target))
+  if (!sidebar.contains(e.target) && !openBtn.contains(e.target)) 
     sidebar.classList.remove("active");
 });
 const slider = document.getElementById("scroll_bar");
