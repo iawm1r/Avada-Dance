@@ -6,7 +6,7 @@ window.onload = () => {
   ];
   let currengeBg = 0;
   const header = document.getElementById("myHeader");
-  header.style.backgroundImage = `url("${backgrounds[currengeBg]})`;
+  header.style.backgroundImage = `url("${backgrounds[currengeBg]}")`;
   header.style.backgroundSize = "cover";
   header.style.backgroundRepeat = "no-repeat";
   setInterval(() => {
